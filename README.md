@@ -1,3 +1,5 @@
+> **Status (2026-12-17):** projeto de estudo/portfólio de Machine Learning (previsão de qualidade de vinhos); pipeline e resultados documentados abaixo. Licença MIT adicionada nesta data.
+
 
 ![pytest](https://img.shields.io/badge/tests-passing-brightgreen?style=flat-square&logo=pytest)
 # wine_prediction
